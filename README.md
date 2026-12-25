@@ -2,7 +2,7 @@
 
 Exploratory analysis of simulated bioreactor batch data (14 runs) to investigate how operating conditions are associated with process yield.
 
-📊 **[Download the Excel workbook]([Bioreactor_Yields.xlsx](https://github.com/Mariana3600/bioreactor-yield-analysis/blob/main/Bioreactor%20Yields.xlsx))**
+📊 **[Download the Excel workbook]([Bioreactor_Yields.xlsx])**
 
 ## Objective
 Assess the association between temperature, agitation speed, the presence of baffles and yield (%). Duration was constant (260 min), so its effect could not be assessed.
